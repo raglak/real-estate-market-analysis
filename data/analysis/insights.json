@@ -1,0 +1,401 @@
+{
+  "dataset_overview": {
+    "total_records": 1200,
+    "total_features": 23,
+    "cities": [
+      "Phoenix",
+      "Seattle",
+      "Nashville",
+      "Denver",
+      "Austin"
+    ],
+    "price_stats": {
+      "mean": 500370.0,
+      "median": 470000.0,
+      "min": 163000.0,
+      "max": 1333000.0
+    }
+  },
+  "market_segments": [
+    {
+      "market_segment": "Budget",
+      "count": 302,
+      "mean_price": 309519.8675496689,
+      "median_price": 320000.0,
+      "mean_sqft": 1725.3311258278145,
+      "mean_bedrooms": 2.5165562913907285,
+      "price_range_min": 0.0,
+      "price_range_max": 368000.0
+    },
+    {
+      "market_segment": "Mid-Range",
+      "count": 299,
+      "mean_price": 420869.5652173913,
+      "median_price": 424000.0,
+      "mean_sqft": 1986.979933110368,
+      "mean_bedrooms": 3.100334448160535,
+      "price_range_min": 368000.0,
+      "price_range_max": 470000.0
+    },
+    {
+      "market_segment": "Upper-Mid",
+      "count": 299,
+      "mean_price": 527351.1705685619,
+      "median_price": 528000.0,
+      "mean_sqft": 2166.264214046823,
+      "mean_bedrooms": 3.448160535117057,
+      "price_range_min": 470000.0,
+      "price_range_max": 596250.0
+    },
+    {
+      "market_segment": "Luxury",
+      "count": 300,
+      "mean_price": 744836.6666666666,
+      "median_price": 704500.0,
+      "mean_sqft": 2304.75,
+      "mean_bedrooms": 3.683333333333333,
+      "price_range_min": 596250.0,
+      "price_range_max": 1333000.0
+    }
+  ],
+  "neighborhood_rankings": [
+    {
+      "neighborhood": "Bothell",
+      "count": 32,
+      "median_price": 749500.0,
+      "mean_price": 710781.25,
+      "price_std": 219657.46565446377,
+      "mean_sqft": 2212.03125,
+      "mean_age": 28.34375,
+      "price_growth_potential": 4.552542737486867e-06,
+      "attractiveness_score": 0.9591836734693877,
+      "rank": 1
+    },
+    {
+      "neighborhood": "Renton",
+      "count": 35,
+      "median_price": 685000.0,
+      "mean_price": 685371.4285714285,
+      "price_std": 135814.33817451494,
+      "mean_sqft": 1993.0857142857142,
+      "mean_age": 30.285714285714285,
+      "price_growth_potential": 7.362992843325921e-06,
+      "attractiveness_score": 0.9469387755102041,
+      "rank": 2
+    },
+    {
+      "neighborhood": "Fremont",
+      "count": 30,
+      "median_price": 719000.0,
+      "mean_price": 700133.3333333334,
+      "price_std": 210622.51465159393,
+      "mean_sqft": 2188.6666666666665,
+      "mean_age": 32.333333333333336,
+      "price_growth_potential": 4.747830504512649e-06,
+      "attractiveness_score": 0.926530612244898,
+      "rank": 3
+    },
+    {
+      "neighborhood": "Capitol Hill",
+      "count": 45,
+      "median_price": 578000.0,
+      "mean_price": 611377.7777777778,
+      "price_std": 184093.39142858106,
+      "mean_sqft": 2061.4444444444443,
+      "mean_age": 26.8,
+      "price_growth_potential": 5.4320255183519145e-06,
+      "attractiveness_score": 0.8775510204081632,
+      "rank": 4
+    },
+    {
+      "neighborhood": "Shoreline",
+      "count": 28,
+      "median_price": 652000.0,
+      "mean_price": 684678.5714285715,
+      "price_std": 175725.3862583929,
+      "mean_sqft": 1941.7857142857142,
+      "mean_age": 31.464285714285715,
+      "price_growth_potential": 5.690697407428454e-06,
+      "attractiveness_score": 0.8285714285714285,
+      "rank": 5
+    },
+    {
+      "neighborhood": "Ballard",
+      "count": 24,
+      "median_price": 681500.0,
+      "mean_price": 689375.0,
+      "price_std": 154842.08294961002,
+      "mean_sqft": 2073.9166666666665,
+      "mean_age": 33.166666666666664,
+      "price_growth_potential": 6.458192636981176e-06,
+      "attractiveness_score": 0.7755102040816326,
+      "rank": 6
+    },
+    {
+      "neighborhood": "Stapleton",
+      "count": 25,
+      "median_price": 568000.0,
+      "mean_price": 579400.0,
+      "price_std": 143268.97780049942,
+      "mean_sqft": 1814.36,
+      "mean_age": 30.84,
+      "price_growth_potential": 6.979878096097605e-06,
+      "attractiveness_score": 0.7224489795918367,
+      "rank": 7
+    },
+    {
+      "neighborhood": "Whittier",
+      "count": 27,
+      "median_price": 560000.0,
+      "mean_price": 563888.8888888889,
+      "price_std": 134492.30270606378,
+      "mean_sqft": 2292.222222222222,
+      "mean_age": 33.44444444444444,
+      "price_growth_potential": 7.435369756331144e-06,
+      "attractiveness_score": 0.7183673469387755,
+      "rank": 8
+    },
+    {
+      "neighborhood": "Redmond",
+      "count": 22,
+      "median_price": 670500.0,
+      "mean_price": 721863.6363636364,
+      "price_std": 197861.25380573064,
+      "mean_sqft": 2166.1363636363635,
+      "mean_age": 30.318181818181817,
+      "price_growth_potential": 5.054046614815483e-06,
+      "attractiveness_score": 0.6857142857142857,
+      "rank": 9
+    },
+    {
+      "neighborhood": "The Gulch",
+      "count": 29,
+      "median_price": 471000.0,
+      "mean_price": 456137.9310344828,
+      "price_std": 103386.83397040285,
+      "mean_sqft": 1993.2758620689656,
+      "mean_age": 17.655172413793103,
+      "price_growth_potential": 9.672411482164893e-06,
+      "attractiveness_score": 0.6734693877551021,
+      "rank": 10
+    },
+    {
+      "neighborhood": "Baker",
+      "count": 24,
+      "median_price": 565000.0,
+      "mean_price": 561583.3333333334,
+      "price_std": 178038.56852956882,
+      "mean_sqft": 2000.875,
+      "mean_age": 26.416666666666668,
+      "price_growth_potential": 5.6167605045303375e-06,
+      "attractiveness_score": 0.6653061224489796,
+      "rank": 11
+    },
+    {
+      "neighborhood": "Bellevue",
+      "count": 22,
+      "median_price": 630500.0,
+      "mean_price": 714000.0,
+      "price_std": 237146.12734406124,
+      "mean_sqft": 1831.9545454545455,
+      "mean_age": 29.772727272727273,
+      "price_growth_potential": 4.216809320057584e-06,
+      "attractiveness_score": 0.6489795918367347,
+      "rank": 12
+    },
+    {
+      "neighborhood": "Congress Park",
+      "count": 25,
+      "median_price": 509000.0,
+      "mean_price": 542400.0,
+      "price_std": 139708.02887927857,
+      "mean_sqft": 1945.56,
+      "mean_age": 34.4,
+      "price_growth_potential": 7.157784760273857e-06,
+      "attractiveness_score": 0.6489795918367347,
+      "rank": 13
+    },
+    {
+      "neighborhood": "East Austin",
+      "count": 26,
+      "median_price": 474500.0,
+      "mean_price": 476692.3076923077,
+      "price_std": 101212.55622926207,
+      "mean_sqft": 2297.6923076923076,
+      "mean_age": 27.692307692307693,
+      "price_growth_potential": 9.880197055144478e-06,
+      "attractiveness_score": 0.6448979591836734,
+      "rank": 14
+    },
+    {
+      "neighborhood": "Park Hill",
+      "count": 23,
+      "median_price": 567000.0,
+      "mean_price": 565304.3478260869,
+      "price_std": 92271.55317697703,
+      "mean_sqft": 2238.478260869565,
+      "mean_age": 25.130434782608695,
+      "price_growth_potential": 1.0837576323029893e-05,
+      "attractiveness_score": 0.6408163265306122,
+      "rank": 15
+    },
+    {
+      "neighborhood": "Mueller",
+      "count": 29,
+      "median_price": 442000.0,
+      "mean_price": 478965.5172413793,
+      "price_std": 131228.3948908001,
+      "mean_sqft": 2017.5862068965516,
+      "mean_age": 25.862068965517242,
+      "price_growth_potential": 7.620301999671156e-06,
+      "attractiveness_score": 0.6367346938775511,
+      "rank": 16
+    },
+    {
+      "neighborhood": "LoDo",
+      "count": 22,
+      "median_price": 591500.0,
+      "mean_price": 599590.9090909091,
+      "price_std": 152306.28886459555,
+      "mean_sqft": 1921.8181818181818,
+      "mean_age": 23.90909090909091,
+      "price_growth_potential": 6.565717065623122e-06,
+      "attractiveness_score": 0.636734693877551,
+      "rank": 17
+    },
+    {
+      "neighborhood": "South Congress",
+      "count": 32,
+      "median_price": 429500.0,
+      "mean_price": 425562.5,
+      "price_std": 107911.83303826055,
+      "mean_sqft": 1925.03125,
+      "mean_age": 41.0625,
+      "price_growth_potential": 9.266824330983667e-06,
+      "attractiveness_score": 0.616326530612245,
+      "rank": 18
+    },
+    {
+      "neighborhood": "Kirkland",
+      "count": 16,
+      "median_price": 692500.0,
+      "mean_price": 706562.5,
+      "price_std": 211982.0648860024,
+      "mean_sqft": 2035.125,
+      "mean_age": 22.625,
+      "price_growth_potential": 4.717380220528421e-06,
+      "attractiveness_score": 0.5959183673469387,
+      "rank": 19
+    },
+    {
+      "neighborhood": "Cedar Park",
+      "count": 25,
+      "median_price": 443000.0,
+      "mean_price": 460920.0,
+      "price_std": 93446.02720287257,
+      "mean_sqft": 2030.72,
+      "mean_age": 30.64,
+      "price_growth_potential": 1.0701364519531543e-05,
+      "attractiveness_score": 0.5877551020408163,
+      "rank": 20
+    }
+  ],
+  "risk_assessment": {
+    "price_volatility": {
+      "coefficient_of_variation": 0.354,
+      "risk_level": "Medium"
+    },
+    "outlier_risk": {
+      "outlier_count": 28,
+      "outlier_pct": 2.33
+    },
+    "geographic_concentration": {
+      "max_city_share": 21.25,
+      "risk_level": "Low"
+    },
+    "aging_stock": {
+      "pct_over_50_years": 16.08,
+      "risk_level": "Low"
+    }
+  },
+  "market_projections": {
+    "historical_appreciation_pct": 6.53,
+    "projected_1yr_growth_pct": 0.33,
+    "projected_5yr_growth_pct": 1.63,
+    "city_profiles": {
+      "Austin": {
+        "median_price": 436000.0,
+        "listing_count": 255,
+        "price_range": [
+          214000.0,
+          836000.0
+        ]
+      },
+      "Denver": {
+        "median_price": 553000.0,
+        "listing_count": 233,
+        "price_range": [
+          256000.0,
+          1030000.0
+        ]
+      },
+      "Nashville": {
+        "median_price": 413000.0,
+        "listing_count": 227,
+        "price_range": [
+          163000.0,
+          755000.0
+        ]
+      },
+      "Phoenix": {
+        "median_price": 353000.0,
+        "listing_count": 240,
+        "price_range": [
+          163000.0,
+          661000.0
+        ]
+      },
+      "Seattle": {
+        "median_price": 677000.0,
+        "listing_count": 245,
+        "price_range": [
+          263000.0,
+          1333000.0
+        ]
+      }
+    }
+  },
+  "model_performance": {
+    "Linear Regression": {
+      "r2": 0.5296,
+      "rmse": 122016.5444,
+      "mae": 92866.4822,
+      "mape": 20.0937
+    },
+    "Ridge Regression": {
+      "r2": 0.5298,
+      "rmse": 121991.3896,
+      "mae": 92663.2757,
+      "mape": 20.0553
+    },
+    "Random Forest": {
+      "r2": 0.6627,
+      "rmse": 103316.3602,
+      "mae": 79129.2967,
+      "mape": 17.0762
+    },
+    "XGBoost": {
+      "r2": 0.6926,
+      "rmse": 98633.3926,
+      "mae": 76128.9137,
+      "mape": 16.3027
+    },
+    "LightGBM": {
+      "r2": 0.7018,
+      "rmse": 97137.2764,
+      "mae": 76094.1743,
+      "mape": 16.2075
+    }
+  },
+  "best_model": "LightGBM"
+}

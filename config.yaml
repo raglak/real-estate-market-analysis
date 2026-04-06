@@ -1,0 +1,119 @@
+# Real Estate Market Analysis Configuration
+
+# Data paths
+data:
+  raw_path: "data/raw/real_estate_data.csv"
+  processed_path: "data/processed/cleaned_data.csv"
+  analysis_path: "data/analysis/insights.json"
+
+# Output paths
+outputs:
+  visualizations: "outputs/visualizations"
+  reports: "outputs/reports"
+  models: "outputs/models"
+
+# Data generation
+data_generation:
+  n_records: 1200
+  random_seed: 42
+  cities:
+    - name: "Austin"
+      state: "TX"
+      base_price: 420000
+      lat_center: 30.2672
+      lon_center: -97.7431
+    - name: "Denver"
+      state: "CO"
+      base_price: 510000
+      lat_center: 39.7392
+      lon_center: -104.9903
+    - name: "Nashville"
+      state: "TN"
+      base_price: 380000
+      lat_center: 36.1627
+      lon_center: -86.7816
+    - name: "Phoenix"
+      state: "AZ"
+      base_price: 350000
+      lat_center: 33.4484
+      lon_center: -112.0740
+    - name: "Seattle"
+      state: "WA"
+      base_price: 650000
+      lat_center: 47.6062
+      lon_center: -122.3321
+
+# Data processing
+processing:
+  outlier_method: "iqr"
+  outlier_threshold: 1.5
+  test_size: 0.2
+  validation_size: 0.1
+  random_seed: 42
+  scaling_method: "standard"  # standard or minmax
+
+# Feature engineering
+features:
+  target_column: "price"
+  categorical_columns:
+    - "city"
+    - "neighborhood"
+    - "property_type"
+    - "condition"
+  numeric_columns:
+    - "sqft"
+    - "bedrooms"
+    - "bathrooms"
+    - "lot_size"
+    - "age"
+    - "garage_spaces"
+  binary_columns:
+    - "has_pool"
+    - "has_basement"
+    - "has_ac"
+    - "has_fireplace"
+  drop_columns:
+    - "property_id"
+    - "address"
+    - "zip_code"
+    - "last_sale_date"
+
+# Model configuration
+models:
+  random_state: 42
+  cv_folds: 5
+  linear_regression:
+    fit_intercept: true
+  random_forest:
+    n_estimators: 200
+    max_depth: 15
+    min_samples_split: 5
+    min_samples_leaf: 2
+    n_jobs: -1
+  xgboost:
+    n_estimators: 300
+    max_depth: 6
+    learning_rate: 0.05
+    subsample: 0.8
+    colsample_bytree: 0.8
+    n_jobs: -1
+  lightgbm:
+    n_estimators: 300
+    max_depth: 6
+    learning_rate: 0.05
+    num_leaves: 31
+    n_jobs: -1
+
+# Visualization
+visualization:
+  figure_size: [12, 8]
+  dpi: 100
+  style: "seaborn-v0_8-whitegrid"
+  color_palette: "husl"
+  save_format: "png"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "real_estate_analysis.log"

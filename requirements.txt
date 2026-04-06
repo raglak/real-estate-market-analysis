@@ -1,0 +1,30 @@
+# Core data science
+pandas>=1.5.0
+numpy>=1.23.0
+scipy>=1.9.0
+
+# Machine learning
+scikit-learn>=1.1.0
+xgboost>=1.7.0
+lightgbm>=3.3.0
+
+# Deep learning (optional - comment out if not needed)
+# tensorflow>=2.10.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+plotly>=5.11.0
+
+# Notebooks
+jupyter>=1.0.0
+ipykernel>=6.0.0
+nbformat>=5.7.0
+
+# Utilities
+joblib>=1.2.0
+PyYAML>=6.0
+tqdm>=4.64.0
+
+# Statistical analysis
+statsmodels>=0.13.0
