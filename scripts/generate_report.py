@@ -201,7 +201,7 @@ def main():
     best_model = insights.get("best_model", "")
 
     html = HTML_TEMPLATE.format(
-        generated_at=datetime.now().strftime("%Y-%m-%d %H:%M"),
+        generated_at=datetime.now().astimezone().strftime("%Y-%m-%d %H:%M %Z"),
         year=datetime.now().year,
         total_records=overview.get("total_records", 0),
         mean_price=price_stats.get("mean", 0),

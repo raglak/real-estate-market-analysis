@@ -5,6 +5,7 @@ Creates derived features to improve predictive model performance.
 """
 
 import logging
+import datetime
 from typing import Dict, List, Optional, Tuple
 
 import numpy as np
@@ -118,7 +119,7 @@ class FeatureEngineer:
         df = df.copy()
 
         if "year_built" in df.columns:
-            current_year = 2024
+            current_year = datetime.datetime.now().year
             df["property_age"] = current_year - df["year_built"]
             df["decade_built"] = (df["year_built"] // 10) * 10
             df["is_new_construction"] = (df["property_age"] <= 5).astype(int)
@@ -127,7 +128,7 @@ class FeatureEngineer:
         if "last_sale_date" in df.columns:
             try:
                 df["last_sale_date"] = pd.to_datetime(df["last_sale_date"])
-                reference = pd.Timestamp("2024-01-01")
+                reference = pd.Timestamp.now().normalize()
                 df["years_since_sale"] = (
                     (reference - df["last_sale_date"]).dt.days / 365.25
                 ).clip(lower=0)
